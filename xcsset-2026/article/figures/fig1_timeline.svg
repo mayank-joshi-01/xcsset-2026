@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="760" viewBox="0 0 1600 760" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif">
+  <rect width="1600" height="760" fill="#ffffff"/>
+  <text x="80" y="78" font-size="38" font-weight="700" fill="#1f2328">XCSSET in public reporting, 2020–2026</text>
+  <text x="80" y="118" font-size="22" fill="#57606a">Each milestone lists what that report added. The last one is this research.</text>
+
+  <!-- axis -->
+  <line x1="120" y1="300" x2="1500" y2="300" stroke="#d0d7de" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- milestone 1 -->
+  <g>
+    <circle cx="180" cy="300" r="16" fill="#57606a"/>
+    <text x="180" y="262" font-size="24" font-weight="700" fill="#1f2328" text-anchor="middle">Aug 2020</text>
+    <text x="180" y="236" font-size="20" fill="#57606a" text-anchor="middle">Trend Micro</text>
+    <line x1="180" y1="316" x2="180" y2="360" stroke="#d0d7de" stroke-width="2"/>
+    <rect x="70" y="360" width="290" height="300" rx="14" fill="#f6f8fa" stroke="#d0d7de"/>
+    <text font-size="19" fill="#1f2328">
+      <tspan x="92" y="398" font-weight="700">First discovery</tspan>
+      <tspan x="92" y="434">• Spreads via Xcode projects</tspan>
+      <tspan x="92" y="466">• Abuses Safari's development</tspan>
+      <tspan x="108" y="492">build</tspan>
+      <tspan x="92" y="524">• Uses then-unpatched</tspan>
+      <tspan x="108" y="550">macOS flaws (0-days)</tspan>
+    </text>
+  </g>
+
+  <!-- milestone 2 -->
+  <g>
+    <circle cx="520" cy="300" r="16" fill="#57606a"/>
+    <text x="520" y="262" font-size="24" font-weight="700" fill="#1f2328" text-anchor="middle">Mar 2025</text>
+    <text x="520" y="236" font-size="20" fill="#57606a" text-anchor="middle">Microsoft</text>
+    <line x1="520" y1="316" x2="520" y2="360" stroke="#d0d7de" stroke-width="2"/>
+    <rect x="390" y="360" width="290" height="300" rx="14" fill="#f6f8fa" stroke="#d0d7de"/>
+    <text font-size="19" fill="#1f2328">
+      <tspan x="412" y="398" font-weight="700">New variant</tspan>
+      <tspan x="412" y="434">• Hex + Base64 obfuscation</tspan>
+      <tspan x="412" y="466">• .zshrc and fake Launchpad</tspan>
+      <tspan x="428" y="492">persistence</tspan>
+      <tspan x="412" y="524">• Git pre-commit hooks</tspan>
+      <tspan x="412" y="556">• Notes theft, TCC resets</tspan>
+    </text>
+  </g>
+
+  <!-- milestone 3 -->
+  <g>
+    <circle cx="840" cy="300" r="16" fill="#57606a"/>
+    <text x="840" y="262" font-size="24" font-weight="700" fill="#1f2328" text-anchor="middle">Sep 2025</text>
+    <text x="840" y="236" font-size="20" fill="#57606a" text-anchor="middle">Microsoft</text>
+    <line x1="840" y1="316" x2="840" y2="360" stroke="#d0d7de" stroke-width="2"/>
+    <rect x="710" y="360" width="290" height="300" rx="14" fill="#f6f8fa" stroke="#d0d7de"/>
+    <text font-size="19" fill="#1f2328">
+      <tspan x="732" y="398" font-weight="700">Evolves again</tspan>
+      <tspan x="732" y="434">• Fake System Settings →</tspan>
+      <tspan x="748" y="460">root LaunchDaemon</tspan>
+      <tspan x="732" y="492">• Disables Rapid Security</tspan>
+      <tspan x="748" y="518">Responses</tspan>
+      <tspan x="732" y="550">• Clipboard wallet swap</tspan>
+      <tspan x="732" y="582">• Firefox stealer</tspan>
+    </text>
+  </g>
+
+  <!-- milestone 4 -->
+  <g>
+    <circle cx="1160" cy="300" r="16" fill="#57606a"/>
+    <text x="1160" y="262" font-size="24" font-weight="700" fill="#1f2328" text-anchor="middle">Jul 2026</text>
+    <text x="1160" y="236" font-size="20" fill="#57606a" text-anchor="middle">Unit 42 · “v40”</text>
+    <line x1="1160" y1="316" x2="1160" y2="360" stroke="#d0d7de" stroke-width="2"/>
+    <rect x="1030" y="360" width="290" height="300" rx="14" fill="#f6f8fa" stroke="#d0d7de"/>
+    <text font-size="19" fill="#1f2328">
+      <tspan x="1052" y="398" font-weight="700">17 modules, in memory</tspan>
+      <tspan x="1052" y="434">• defaults-based fileless</tspan>
+      <tspan x="1068" y="460">persistence</tspan>
+      <tspan x="1052" y="492">• Chrome DevTools backdoor</tspan>
+      <tspan x="1052" y="524">• Telegram trojanizer</tspan>
+      <tspan x="1052" y="556">• XProtect DB lock,</tspan>
+      <tspan x="1068" y="582">telemetry kill loop</tspan>
+    </text>
+  </g>
+
+  <!-- milestone 5: this research -->
+  <g>
+    <circle cx="1440" cy="300" r="22" fill="#2f6fde"/>
+    <circle cx="1440" cy="300" r="10" fill="#ffffff"/>
+    <text x="1440" y="262" font-size="24" font-weight="700" fill="#2f6fde" text-anchor="middle">Nov 2026</text>
+    <text x="1440" y="236" font-size="20" fill="#2f6fde" text-anchor="middle">This research</text>
+    <line x1="1440" y1="322" x2="1440" y2="360" stroke="#2f6fde" stroke-width="2"/>
+    <rect x="1340" y="360" width="230" height="340" rx="14" fill="#eef4ff" stroke="#2f6fde" stroke-width="2"/>
+    <text font-size="18" fill="#1f2328">
+      <tspan x="1358" y="396" font-weight="700" fill="#2f6fde">Live capture, 23 Nov</tspan>
+      <tspan x="1358" y="430">• New: Android/Gradle</tspan>
+      <tspan x="1374" y="454">infection</tspan>
+      <tspan x="1358" y="484">• New: iPhone photo</tspan>
+      <tspan x="1374" y="508">pull over USB</tspan>
+      <tspan x="1358" y="538">• Safari hijack analysed</tspan>
+      <tspan x="1374" y="562">and boundary-tested</tspan>
+      <tspan x="1358" y="592">• XProtect &gt;5377 gate</tspan>
+      <tspan x="1358" y="622">• 14 infected public repos</tspan>
+      <tspan x="1358" y="652">• 12 new domains + 1 IP</tspan>
+    </text>
+  </g>
+
+  <text x="80" y="738" font-size="16" fill="#8c959f">Sources: Trend Micro (2020); Microsoft Threat Intelligence (11 Mar 2025, 25 Sep 2025); Palo Alto Networks Unit 42 “XCSSET v40” (2026).</text>
+</svg>

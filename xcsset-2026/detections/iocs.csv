@@ -1,0 +1,51 @@
+type,value,context,first_seen_utc,source
+domain,rerkhwoi.ru,primary C2 (served full chain),2026-11-23,pbxproj stub A8CDBB7 + live capture
+domain,cdnamz.in,C2 (alive; served empty),2026-11-23,pbxproj stub AB8F749
+domain,netcdnads.in,C2 (alive),2026-11-23,pbxproj stub A3DC1C3
+domain,funchats.ru,C2 (alive),2026-11-23,pbxproj stub A1ECAD1
+domain,checkcdn.ru,C2 (alive; previously published by Microsoft),2026-11-23,pbxproj stub A4FB9DF
+domain,adobecdn.ru,C2 (alive),2026-11-23,pbxproj stub A66CD37
+domain,littleads.in,C2 (alive; p=xcode_rule),2026-11-23,pbxproj stub A8DAD24
+domain,timewebnet.in,C2 (alive),2026-11-23,pbxproj stub AC0C26C
+domain,whitead.in,C2 (alive),2026-11-23,pbxproj stub AF17F99
+domain,fiddlejoy.ru,C2 (not resolving),2026-11-23,pbxproj stub A45ED5A
+domain,netapsdev.ru,C2 (not resolving),2026-11-23,pbxproj stub A6E983A
+domain,digichat.ru,C2 (not resolving; previously published by Microsoft),2026-11-23,pbxproj stub A97BDCE
+domain,applelink.ru,C2 (not resolving),2026-11-23,pbxproj stub AE6D436
+domain,arb73-c10.shop,backup C2 (re-infection stubs),2026-11-23,decrypted module config
+domain,jw8u6-4oloz3x.best,backup C2 (re-infection stubs),2026-11-23,decrypted module config
+domain,vu18fendn1ovhg.best,backup C2 (android_finder config only),2026-11-23,decrypted module config
+ip,89.185.82.12,C2 host for all live domains (AS215540 Global Connectivity Solutions LLP),2026-11-23,DNS + Shodan
+x509_serial,2ed5d641315fdbd81869072cd30af9a470e6b2a8,self-signed CN=localhost cert on 89.185.82.12 (NotBefore 2026-09-27),2026-11-23,Shodan/VT
+ssh_hostkey_md5,6d:16:73:04:ed:6c:7e:57:13:ef:2f:a0:cd:d0:bd:f2,OpenSSH 9.6p1 Ubuntu on tcp/2223,2026-11-23,Shodan
+url_path,/a,stage-1 endpoint (POST p=<entry>),2026-11-23,
+url_path,/s/<module>,module delivery,2026-11-23,
+url_path,/d/<file>,file/helper download,2026-11-23,
+url_path,/l,encrypted log beacon,2026-11-23,
+url_path,/u,file exfil upload (multipart),2026-11-23,
+url_path,/p,payloader tasking poll (every 120 s),2026-11-23,
+url_path,/w?cbp,clipboard rule set,2026-11-23,
+sha256,d4cfc89f5f74bd8d82e009d379c10fed9eb786779f4227a2046f5018f716ae1f,/tmp/yr run-only AppleScript loader,2026-11-23,/d/bnz_xoj_yqjrzyoew
+sha256,1439044c9e3f1f63a737f829ae742a33c395d3feef4436188a43b74ecd427248,dockutil arm64 build served by C2,2026-11-23,/d/mfztqwoh_nyb64
+sha256,92df2f4a344fa966885411585517c8324b17298c016598e67828c3a61e508b31,dockutil x86_64 build served by C2,2026-11-23,/d/mfztqwoh_nbm64
+path,/tmp/yr,loader,,
+path,/tmp/open,optional renamed interpreter,,
+path,/tmp/u.app,stage-3 hidden applet,,
+path,/tmp/tsqnxa,*_finder payload staging,,
+path,/tmp/gojmsy_syy_gohs,finder_app error flag,,
+path,/tmp/System Settings.app,admin-password phishing applet,,
+path,/Applications/Finder.app,look-alike (real Finder is in /System),,
+path,/Applications/Terminal.app,look-alike (real Terminal is in /System/Applications/Utilities),,
+path,/Applications/Reminders.app,look-alike (real Reminders is in /System/Applications),,
+path,~/Library/Caches/*/Launchpad.app,fake Dock launcher,,
+path,~/Library/Caches/*/Apps.app,fake Dock launcher,,
+path,/tmp/Finder,iphone_screens helper,,
+path,/tmp/Xcode,iphone_screens helper (when Xcode installed),,
+defaults_domain,"first 6 hex of sha1(serial) or nwudsq",state + re-infection stubs,,
+defaults_key,xqpaf_ewsqp_wqx,re-infection stub (backup domain 1),,
+defaults_key,xqpaf_ewsqp_pzw,re-infection stub (backup domain 2),,
+defaults_key,a,run stats first|last|count,,
+bundle_id,com.apple.launchpad.launcher (outside /System),spoofed by fake Launchpad,,
+bundle_id,com.apple.apps.launcher (outside /System),spoofed by fake Apps,,
+pref_change,/Library/Preferences/com.apple.SoftwareUpdate.plist ConfigDataInstall=false,root daemon tamper,,
+pref_change,/Library/Preferences/com.apple.SoftwareUpdate.plist AllowRapidSecurityResponses=false,root daemon tamper,,

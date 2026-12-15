@@ -1,0 +1,15 @@
+# Safety net: nothing that could be a sample, capture or archive belongs in this repo
+*.bin
+*.dylib
+*.app/
+*.zip
+*.tgz
+*.tar*
+*.headers
+*.request.txt
+samples/
+captures/
+__pycache__/
+.DS_Store
+decrypted_record.txt
+main_module.applescript
