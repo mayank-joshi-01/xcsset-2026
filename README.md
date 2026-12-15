@@ -2,7 +2,7 @@
 
 Companion files for **[Inside a 2026 XCSSET campaign](https://mayankjoshi.dev/research/xcsset-2026/)**: static analysis of a live XCSSET delivery chain captured on 23 November 2026, its 16 modules, and the boundary tests run against macOS.
 
-Nothing in this folder is malware. There are no samples, no decoded payloads and no proof-of-concept code here.
+Nothing in this repo is malware. There are no samples, no decoded payloads and no proof-of-concept code here.
 
 ## Check your Mac and your projects
 
@@ -31,7 +31,6 @@ find ~ -path '*/.git/hooks/pre-commit' -exec grep -lE 'base64|xxd' {} +
 | `tools/deobfuscate_strings.py` | Finds a module's string decoder (keyed 52-letter alphabet + shift) and rewrites every call as its plain literal. Text processing only. |
 | `tools/decrypt_stage4_blob.py` | Decrypts the stage-4 argument the way `/tmp/yr` does (AES-256-CBC, IV from the blob, key = fixed prefix + UTC month). You supply the prefix from your own sample via `XCSSET_KEY_PREFIX`; it isn't published here. |
 | `tools/decrypt_dylib_strings.py` | Statically decrypts the XOR-protected strings of the Safari-hijack dylib. Reads bytes only, never loads the binary. Needs `otool`. |
-| `article/` | The write-up in Markdown, with its three figures. |
 
 Run the Python tools with `python3 -I`, from a folder that contains nothing but your sample.
 
@@ -45,7 +44,7 @@ Run the Python tools with `python3 -I`, from a folder that contains nothing but 
 
 ## Prior work
 
-Trend Micro (2020), Microsoft Threat Intelligence (March and September 2025) and Palo Alto Networks Unit 42 ("XCSSET v40", July 2026) documented much of this family. The article credits each of them and lists what I believe is new. If you have seen earlier reporting on anything I call new, open an issue and I will correct it.
+Trend Micro (2020), Microsoft Threat Intelligence (March and September 2025) and Palo Alto Networks Unit 42 ("XCSSET v40", July 2026) documented much of this family. The write-up credits each of them and lists what I believe is new. If you have seen earlier reporting on anything I call new, open an issue and I will correct it.
 
 ## Contact
 
@@ -53,4 +52,4 @@ Mayank Joshi · [mayankjoshi.dev](https://mayankjoshi.dev) · sayhi@mayankjoshi.
 
 ## License
 
-Code (`detections/`, `tools/`) is MIT-licensed; see `LICENSE`. The article and figures are © Mayank Joshi, shared under CC BY 4.0.
+Code (`detections/`, `tools/`) is MIT-licensed; see `LICENSE`.
